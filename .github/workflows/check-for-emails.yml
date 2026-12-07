@@ -1,5 +1,6 @@
 name: check-for-emails
 on:
+  workflow_dispatch:
   issue_comment:
     types: [created, edited]
   issues:
